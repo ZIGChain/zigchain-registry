@@ -6,7 +6,7 @@
   "type": "ibc",
   "symbol": "USDT",
   "name": "Tether USD",
-  "description": "Tether USD on ZIGChain",
+  "description": "Tether USD on ZIG Chain",
   "decimals": 6,
   "display_denom": "usdt",
   "base_denom": "ibc/630F28419AFD118B9EA8B96AE9D280CFDA4EB9FAB3108F1CA9E7DC00F396B4F9",

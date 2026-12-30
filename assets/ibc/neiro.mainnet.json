@@ -6,7 +6,7 @@
   "type": "ibc",
   "symbol": "NEIRO",
   "name": "NEIRO",
-  "description": "NEIRO on ZIGChain",
+  "description": "NEIRO on ZIG Chain",
   "decimals": 9,
   "display_denom": "neiro",
   "base_denom": "ibc/E5EE3EF1D0770C7E5F8CE3AF49B9828613BC90C12EA7577D688B1022EFDDA43C",

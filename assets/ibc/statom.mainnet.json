@@ -6,7 +6,7 @@
   "type": "ibc",
   "symbol": "stATOM",
   "name": "Stride Staked ATOM",
-  "description": "Stride Staked ATOM on ZIGChain",
+  "description": "Stride Staked ATOM on ZIG Chain",
   "decimals": 6,
   "display_denom": "statom",
   "base_denom": "ibc/729AE368985B0F7B35648D17BA74A3D0A1C833FBAE8C3B49D75C6A2B578B9930",

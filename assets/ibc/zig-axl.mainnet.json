@@ -6,7 +6,7 @@
     "type": "ibc",
     "symbol": "ZIG.axl",
     "name": "ZIG (Axelar)",
-    "description": "ZIG bridged via Axelar on ZIGChain",
+    "description": "ZIG bridged via Axelar on ZIG Chain",
     "decimals": 18,
     "display_denom": "zig.axl",
     "base_denom": "ibc/9BEE293E6559ED860CC702685996F394D4991D6DFFD60A19ABC3723E6F34788A",
