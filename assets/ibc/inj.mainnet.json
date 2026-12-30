@@ -6,7 +6,7 @@
   "type": "ibc",
   "symbol": "INJ",
   "name": "Injective",
-  "description": "Injective INJ on ZIGChain",
+  "description": "Injective INJ on ZIG Chain",
   "decimals": 18,
   "display_denom": "inj",
   "base_denom": "ibc/6F0955036B92C0A1EE4EB03942A989369DB275CA57454E5F564B581AB5D81CDB",

@@ -3,7 +3,7 @@
   "chain_name": "ethereum",
   "assets": [
     {
-      "description": "Ether ETH on ZIGChain",
+      "description": "Ether ETH on ZIG Chain",
       "denom_units": [
         {
           "denom": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "description": "NEIRO on ZIGChain",
+      "description": "NEIRO on ZIG Chain",
       "denom_units": [
         {
           "denom": "0x812ba41e071c7b7fa4ebcfb62df5f45f6fa853ee",
@@ -68,7 +68,7 @@
       ]
     },
     {
-      "description": "Wrapped Bitcoin on ZIGChain",
+      "description": "Wrapped Bitcoin on ZIG Chain",
       "denom_units": [
         {
           "denom": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
@@ -81,7 +81,7 @@
         }
       ],
       "base": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-      "name": "Wrapped Bitcoin on ZIGChain",
+      "name": "Wrapped Bitcoin on ZIG Chain",
       "display": "wbtc",
       "symbol": "WBTC",
       "type_asset": "erc20",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "description": "Tether USD on ZIGChain",
+      "description": "Tether USD on ZIG Chain",
       "denom_units": [
         {
           "denom": "0xdac17f958d2ee523a2206206994597c13d831ec7",
@@ -136,7 +136,7 @@
       ]
     },
     {
-      "description": "SolvBTC on ZIGChain",
+      "description": "SolvBTC on ZIG Chain",
       "denom_units": [
         {
           "denom": "0x7a56e1c57c7475ccf742a1832b028f0456652f97",
@@ -149,7 +149,7 @@
         }
       ],
       "base": "0x7a56e1c57c7475ccf742a1832b028f0456652f97",
-      "name": "SolvBTC on ZIGChain",
+      "name": "SolvBTC on ZIG Chain",
       "display": "solvbtc",
       "symbol": "SolvBTC",
       "type_asset": "erc20",

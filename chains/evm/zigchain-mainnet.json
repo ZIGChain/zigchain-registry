@@ -2,7 +2,7 @@
     "$schema": "../../schemas/chain.evm.schema.json",
     "chain_id": 944,
     "network_id": 944,
-    "name": "ZIGChain",
+    "name": "ZIG Chain",
     "short_name": "zigchain",
     "chain": "ZIG",
     "native_currency": {

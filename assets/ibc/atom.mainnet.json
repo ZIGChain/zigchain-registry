@@ -6,7 +6,7 @@
   "type": "ibc",
   "symbol": "ATOM",
   "name": "Cosmos Hub Atom",
-  "description": "Cosmos Hub Atom on ZIGChain",
+  "description": "Cosmos Hub Atom on ZIG Chain",
   "decimals": 6,
   "display_denom": "atom",
   "base_denom": "ibc/EF48E6B1A1A19F47ECAEA62F5670C37C0580E86A9E88498B7E393EB6F49F33C0",

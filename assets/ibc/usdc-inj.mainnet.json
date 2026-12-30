@@ -6,7 +6,7 @@
   "type": "ibc",
   "symbol": "USDC.inj",
   "name": "Injective USDC",
-  "description": "Circle USDC issued natively on Injective, bridged to ZIGChain over IBC",
+  "description": "Circle USDC issued natively on Injective, bridged to ZIG Chain over IBC",
   "decimals": 6,
   "display_denom": "usdc",
   "base_denom": "ibc/6C6F5A015608CF3951DFE6A117390210AB825BF0CC1AD33B2B100B05529A9B6B",

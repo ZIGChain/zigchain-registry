@@ -1,9 +1,9 @@
-# ZIGChain Registry
+# ZIG Chain Registry
 
-Canonical registry for ZIGChain. Includes metadata for native, factory, and IBC tokens, auto-generating wallet-ready asset lists and dApps — with the tooling to validate them, verify them on-chain, and publish them to the upstream [Cosmos Chain Registry](https://github.com/cosmos/chain-registry) so wallets and frontends render them correctly.
+Canonical registry for ZIG Chain. Includes metadata for native, factory, and IBC tokens, auto-generating wallet-ready asset lists and dApps — with the tooling to validate them, verify them on-chain, and publish them to the upstream [Cosmos Chain Registry](https://github.com/cosmos/chain-registry) so wallets and frontends render them correctly.
 
 - **Native base denoms** (e.g., `uzig`) — manually added, maintainer-curated.
-- **Factory tokens** (`coin.{creator}.{subdenom}`) — automatically discovered from the ZIGChain network.
+- **Factory tokens** (`coin.{creator}.{subdenom}`) — automatically discovered from the ZIG Chain network.
 - **IBC tokens** (`ibc/{hash}`) — manual whitelist; only verified, accepted assets are listed.
 
 Assets live in `assets/{native,factory,ibc}/*.json` with a `network` suffix (`zig.mainnet.json`, `zig.testnet.json`). Validation is driven by Pydantic models in `models/` that serve as the single source of truth; JSON schemas in `schemas/` are auto-generated from them. The `scripts/generate_chain_registry.py` generator produces Cosmos-compatible `assetlist.json` outputs under `generated/chain-registry/` which can be synced to the upstream Cosmos Chain Registry.
@@ -60,7 +60,7 @@ The full walkthrough below explains what each step does, what to expect, and wha
 
    If omitted, the scripts fall back to public Numia endpoints. See [Endpoint configuration](#endpoint-configuration) for details.
 
-3. **`zigchaind` binary** — only required for factory token contributors (the importer shells out to `zigchaind q factory list-denom`). Install from the [ZIGChain node docs](https://docs.zigchain.com). Verify with `which zigchaind`.
+3. **`zigchaind` binary** — only required for factory token contributors (the importer shells out to `zigchaind q factory list-denom`). Install from the [ZIG Chain node docs](https://docs.zigchain.com). Verify with `which zigchaind`.
 
 4. **Git fork and remote wiring** — fork this repo on GitHub, clone your fork, and add this repo as `upstream`:
 
@@ -83,7 +83,7 @@ Never work directly on `main`. A branch per asset addition keeps PRs focused and
 ### Step 2 — Choose your asset type
 
 ```
-Is your token minted via the ZIGChain x/factory module (denom looks like coin.{creator}.{subdenom})?
+Is your token minted via the ZIG Chain x/factory module (denom looks like coin.{creator}.{subdenom})?
 ├── Yes → Step 4a (Factory)
 └── No
     ├── Is it bridged via IBC from another chain (denom looks like ibc/{HASH})?
@@ -178,7 +178,7 @@ python3 scripts/verify_chain_denominations.py --network mainnet
 
 For testnet contributions, pass `--network testnet`.
 
-**What it does:** queries the ZIGChain REST API (`/cosmos/bank/v1beta1/supply` and `/zigchain/factory/denom`) and reconciles your registry entry against what actually exists on-chain. Factory tokens with zero supply are handled via the factory module query; native and IBC tokens are checked against bank supply.
+**What it does:** queries the ZIG Chain REST API (`/cosmos/bank/v1beta1/supply` and `/zigchain/factory/denom`) and reconciles your registry entry against what actually exists on-chain. Factory tokens with zero supply are handled via the factory module query; native and IBC tokens are checked against bank supply.
 
 **Expected output:**
 
@@ -251,9 +251,9 @@ If you'd like to open the upstream PR yourself after your asset is verified, it'
 
 ## EVM Chain Registry
 
-Alongside Cosmos chain/asset data, this repo is the canonical source-of-truth for ZIGChain's **EVM** chain metadata (chainId, RPC, explorer, faucet, native currency). The same operator-driven sync pattern that mirrors Cosmos data into `cosmos/chain-registry` mirrors EVM data into [`ethereum-lists/chains`](https://github.com/ethereum-lists/chains) — which then propagates automatically to `chainid.network/chains.json` and `chainlist.org`.
+Alongside Cosmos chain/asset data, this repo is the canonical source-of-truth for ZIG Chain's **EVM** chain metadata (chainId, RPC, explorer, faucet, native currency). The same operator-driven sync pattern that mirrors Cosmos data into `cosmos/chain-registry` mirrors EVM data into [`ethereum-lists/chains`](https://github.com/ethereum-lists/chains) — which then propagates automatically to `chainid.network/chains.json` and `chainlist.org`.
 
-ZIGChain currently registers:
+ZIG Chain currently registers:
 - Mainnet (`zigchain-1`) → EVM chain ID **944**, shortName `zigchain`
 - Testnet (`zig-test-2`) → EVM chain ID **2061**, shortName `zigchain-testnet`
 
@@ -321,7 +321,7 @@ See the [Cosmos EVM JSON-RPC reference](https://docs.cosmos.network/evm/latest/a
 
 **Requirements before first sync (operator-side, both flows):**
 - A `ZIGChain/chains` fork of `ethereum-lists/chains` must exist with SSH push access for the operator.
-- Public ZIGChain EVM RPC must be reachable and return the correct `chainId` (flow 2 only — flow 1 has no RPCs to check).
+- Public ZIG Chain EVM RPC must be reachable and return the correct `chainId` (flow 2 only — flow 1 has no RPCs to check).
 - `npm` / `npx` installed (or `prettier` globally) — `npm i -g prettier`.
 
 **CLI flag reference:**
@@ -373,8 +373,8 @@ Asset filenames must include the network suffix, e.g., `zig.mainnet.json`. Facto
   "asset_id": "zig",
   "type": "native",
   "symbol": "ZIG",
-  "name": "ZIGChain Native Token",
-  "description": "The native staking token of ZIGChain",
+  "name": "ZIG Chain Native Token",
+  "description": "The native staking token of ZIG Chain",
   "decimals": 6,
   "display_denom": "ZIG",
   "base_denom": "uzig",
@@ -416,7 +416,7 @@ Factory tokens with a protected symbol fail validation outright. IBC tokens with
 
 ### Endpoint configuration
 
-Scripts that query ZIGChain nodes or REST APIs read endpoints from `config.yaml`. Endpoints are **not hard-coded**; they're resolved via the `get_rpc_endpoint(network)` and `get_api_endpoint(network)` functions in `scripts/config.py`.
+Scripts that query ZIG Chain nodes or REST APIs read endpoints from `config.yaml`. Endpoints are **not hard-coded**; they're resolved via the `get_rpc_endpoint(network)` and `get_api_endpoint(network)` functions in `scripts/config.py`.
 
 **Setup:**
 
